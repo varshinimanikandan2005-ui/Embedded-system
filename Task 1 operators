@@ -1,0 +1,79 @@
+/******************************************************************************
+
+                            Online C Compiler.
+                Code, Compile, Run and Debug C program online.
+Write your code in this editor and press "Run" button to compile and execute it.
+
+*******************************************************************************/
+
+#include <stdio.h>
+
+int main()
+{
+//1 Arithmetic Operators
+int a=5;
+int b=6;
+printf("%d\n",a+b);
+printf("%d\n",a-b);
+printf("%d\n",a*b);
+printf("%d\n",b/a);
+printf("%d\n",b%a);
+
+//2 Increment 
+printf("%d\n",a);
+printf("%d\n",++a);
+printf("%d\n",b++);
+printf("%d\n",b);
+
+//3 Decrement
+printf("%d\n",--a);
+printf("%d\n",b--);
+
+//4 Speed Calculation
+printf("enter a number for d:");
+scanf("%d",&d);
+printf("enter a number for t:");
+scanf("%d",&t);
+int speed=d/t;
+printf("%d\n",speed);
+
+//Remainder Calculation
+int v1;
+int v2;
+int Reminder;
+printf("Enter a number v1:");
+scanf("%d",&v1);
+printf("Enter a number v2:");
+scanf("%d",&v2);
+int Remainder=v2%v1;
+printf("%d",Remainder);
+
+//Average calculation
+int a=23;
+int b=45;
+int c=78;
+int Avg=(a+b+c)/3;
+printf("%d",Avg);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+return 0;
+}
