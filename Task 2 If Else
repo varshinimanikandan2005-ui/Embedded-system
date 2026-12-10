@@ -1,0 +1,117 @@
+
+//Eligibility For Voting
+/*int a;
+printf("enter a number:");
+scanf("%d",&a);
+if(a>=18){
+    printf("Eligible");
+}
+else{
+      printf("Not Eligible");
+}*/
+
+//Positive or Negative
+/*int a;
+printf("enter a number:");
+scanf("%d",&a);
+if (a>=0){
+    printf("positive");
+}
+else{
+printf("negative");
+}*/
+
+//Pass or Fail
+/*int mark;
+printf("enter the mark:");
+scanf("%d",&mark);
+if (mark>=35){
+    printf("PASS");
+}
+else{
+printf("FAIL");
+}*/
+
+//ATM Withdrawal availability
+/*int wd;
+printf("enter the wd:");
+scanf("%d",&wd);
+if (wd<=5000){
+    printf("Available");
+}
+else{
+printf("Not Available");
+}*/
+
+//Eligibility For Shopping Discount
+/*float discount;
+printf("enter the discount:");
+scanf("%f",&discount);
+if(discount>=25){
+    printf("Available");
+}
+else{
+printf("Not Available");
+}*/
+
+//Eligibility For Driving Licence
+/*int age;
+printf("enter the age:");
+scanf("%d",&age);
+if(age>=18){
+    printf("Eligble");
+}
+else{
+printf("Not Eligible");
+}
+  return 0;
+}
+#include <stdio.h>
+
+int main()
+{
+    // Odd or Even
+    /*int a;
+    printf("Enter a number:");
+    scanf("%d", &a);
+    if(a%2==0){
+        printf("EVEN");
+    }
+    else{
+        printf("ODD");
+    }*/
+    
+    // Swapping of Two Numbers
+    /*int a;
+    int b;
+    printf("Enter a number:");
+    scanf("%d",&a);
+    printf("Enter a number:");
+    scanf("%d",&b);
+    a = a+b;
+    b = a-b;
+    a = a-b;
+    printf("After Swap : a = %d,b = %d", a,b);*/
+    
+    //Minimum Age Eligibility 
+    /*int age;
+    printf("Enter a age:");
+    scanf("%d", &age);
+    if(age>=25){
+        printf("ELIGIBLE");
+    }
+    else{
+        printf("NOT ELIGIBLE");
+    }*/
+   //Bitwise Operator
+    /*int a;
+    int b;
+    printf("Enter a number:");
+    scanf("%d", &a);
+    printf("Enter a number");
+    scanf("%d", &b);
+ printf("AND = %d\n", a & b);
+    printf("OR = %d\n", a | b);
+    printf("XOR = %d\n", a ^ b);
+    return 0;
+}
