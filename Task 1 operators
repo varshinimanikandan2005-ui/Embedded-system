@@ -54,26 +54,155 @@ int b=45;
 int c=78;
 int Avg=(a+b+c)/3;
 printf("%d",Avg);
+/******************************************************************************
 
+                            Online C Compiler.
+                Code, Compile, Run and Debug C program online.
+Write your code in this editor and press "Run" button to compile and execute it.
 
+*******************************************************************************/
 
+#include <stdio.h>
 
+int main()
+{
+    // Area & Perimeter of Circle
+   /* float pi;
+    int radius;
+    float Area;
+    printf("enter a number for pi:");
+scanf("%f",& pi);
+printf("enter a number for radius:");
+scanf("%d",& radius);
+Area = pi*radius*radius;
+printf("%f",Area);*/
+/*float pi;
+    int radius;
+    float perimeter;
+    printf("enter a number for pi:");
+scanf("%f",& pi);
+printf("enter a number for radius:");
+scanf("%d",& radius);
+perimeter = 2*pi*radius;
+printf("%f",perimeter);*/
 
+// Area & Perimeter of Square
+/*int side;
+int Area;
+printf("Enter a number for side:");
+scanf("%d",&side);
+Area = side*side;
+printf("%d",Area);*/
+/*int side;
+int perimeter;
+printf("enter a number for side:");
+scanf("%d",&side);
+perimeter = 4*side;
+printf("%d",perimeter);*/
 
+//Area & Perimeter of Rectangle
+/*int l;
+int b;
+int area;
+printf("enter a number for l:");
+scanf("%d",&l);
+printf("enter a number for b");
+scanf("%d",&b);
+area = l*b;
+printf("%d",area);*/
+/*int l;
+int b;
+int perimeter;
+printf("enter a number for l:");
+scanf("%d",&l);
+printf("enter a number for b");
+scanf("%d",&b);
+perimeter = 2*(l+b);
+printf("%d",perimeter);*/
 
+//Celcius to Farenheit Calculation
+/*int c;
+float F;
+printf("enter a number for c:");
+scanf("%d",&c);
+F=(c*1.8)+32;
+printf("%f",F);*/
 
+// Simple Intrest Calculation
+/*int p;
+int r;
+int t;
+int SI;
+printf("enter a number for p:");
+scanf("%d",&p);
+printf("enter a number for r:");
+scanf("%d",&r);
+printf("enter a number for t:");
+scanf("%d",&t);
+SI = p*r*t/100;
+printf("%d",SI);*/
 
+//Calculation of total & percentage of 5 Subjects
+ /*int a, b, c, d, e;
+ int t=0;
+ float p;
+printf("Enter your subject marks: ");
+scanf("%d %d %d %d %d", &a, &b, &c, &d, &e);
+t = a + b + c + d + e;
+printf("Total = %d\n", t);
+p = t / 5.0;
+printf("Percentage = %.2f\n", p);*/
 
+//Assignment Operators
+ /*int v = 25;
+ printf("%d\n",v);
+ v=25;
+ printf("%d\n",v);
+v+=4;
+printf("%d\n",v);
+v-=2;
+printf("%d\n",v);
+v*=3;
+printf("%d\n",v);
+v/=1;
+printf("%d\n",v);
+v%=1;
+printf("%d\n",v);
+ return 0;
+}
+//Last Two Digits
+int main()
+{
+/*int a;
+int L;
+printf("enter a number for a:");
+scanf("%d",&a);
+L = a%100; 
+printf("%d",L);*/
 
+// Coma operator
 
+/*int v1,v2,square,cube;
+square=(v1=4,v1*v1);
+cube=(v2=5,v2*v2*v2);
+printf("%d\n",square);
+printf("%d\n",cube);*/
 
+// Size Of operator
+/*int a=10;
+char b[]="happy";
+printf("%d\n",sizeof(a));
+printf("%zu\n",sizeof(b));*/
 
-
-
-
-
-
-
-
+//Smaller number
+/*int a;
+int b;
+int s;
+printf("enter a number for a:");
+scanf("%d",&a);
+printf("enter a number for b:");
+scanf("%d",&b);
+s=(a<b)?a:b;
+printf("the smaller number is:%d",s);*/
 return 0;
 }
