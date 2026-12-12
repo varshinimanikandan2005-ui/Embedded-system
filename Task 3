@@ -1,0 +1,251 @@
+#include <stdio.h>
+
+int main()
+{
+//Palindrome Number
+ /*int n,rev=0,org;
+ int digit;
+ printf("Enter the number:");
+ scanf("%d",&n);
+ org=n;
+ while(n!=0){
+ digit=n%10;
+ rev=rev*10+digit;
+ n/=10;
+ }
+ if(org==rev){
+     printf("%d is a Palindrome number",org,rev);
+ }
+else{
+    printf("The given number is not a palindrome");
+}*/
+//Prime number
+/*int a;
+int pm;
+printf("enter a number");
+scanf("%d",&a);
+for(pm=2;pm>=2;pm++){
+    if(a%pm==0){
+        break;
+    } 
+}
+if(pm==a){
+        printf("%d is a prime number",a);
+}
+    else{
+        printf("%d is not a prime number",a);
+    }*/
+// Largest of three numbers
+/* int a,b,c;
+ int l;
+ printf("enter three number");
+ scanf("%d %d %d",&a,&b,&c);
+ l=(a>b)?((a>c)?a:c):((b>c)?b:c);
+ printf("%d is the largest number",l);*/
+return 0;
+}
+#include <stdio.h>
+
+int main()
+{
+ // Leap Year
+    int year;
+    printf("Enter a year");
+    scanf("%d",&year);
+    if((year%400==0)||(year%4==0 && year%100!=0)){
+        printf("%d is a leap year", year);
+    }
+else{
+    printf("%d is not a leap year", year);
+}
+    return 0;
+}
+char a;
+    printf("Enter a character");
+    scanf("%c", & a);
+    if(a == 'a'||a=='e'|| a=='i'|| a=='o'||a=='u')
+    {
+ printf("%c is a vowel",a);
+    }
+  else{
+      printf("%c is not a vowel",a);
+  } 
+    return 0;
+}
+#include <stdio.h>
+
+int main()
+{
+    //Simple Calculator
+    /*int choice;
+    int num1,num2,result;
+    printf("simple calculator\n");
+    printf("1.Add\n");
+    printf("2.Subb\n");
+    printf("3.Mul\n");
+    printf("4.Div\n");
+    printf("enter your choice\n");
+    scanf("%d",&choice);
+    printf("enter num1:\n");
+    scanf("%d",&num1);
+    printf("enter num2\n:");
+    scanf("%d",&num2);
+    switch(choice){
+        case 1:
+        result=num1+num2;
+        printf("%d",result);
+         break;
+         case 2:
+        result=num1-num2;
+        printf("%d",result);
+         break;
+         case 3:
+        result=num1*num2;
+        printf("%d",result);
+         break;
+         case 4:if(num1=0){
+             result=num1+num2;
+             printf("%d",result);
+             
+         }
+        else{
+            printf("Error");
+        }
+        break;
+        default:
+        printf("Wrong choice");
+        
+        
+        }*/
+        //Display the Month
+       /* int choice;
+    printf("choice\n");
+    printf("1.Jan\n" "2.Feb\n" "3.Mar\n" "4.Apr\n" "5.May\n" "6.Jun\n");
+    printf("7.Jul\n" "8.Aug\n" "9.Sep\n" "10.Oct\n" "11.Nov\n" "12.Dec\n");
+    printf("enter your choice\n");
+    scanf("%d",&choice);
+    switch(choice){
+        case 1:
+        printf("Jan");
+        break;
+         case 2:
+        printf("Feb");
+        break;
+         case 3:
+        printf("Mar");
+        break;
+         case 4:
+        printf("Apr");
+        break;
+         case 5:
+        printf("May");
+        break;
+         case 6:
+        printf("Jun");
+        break;
+         case 7:
+        printf("Jul");
+        break;
+         case 8:
+        printf("Aug");
+        break;
+         case 9:
+        printf("Sep");
+        break;
+         case 10:
+        printf("Oct");
+        break;
+         case 11:
+        printf("Nov");
+        break;
+         case 12:
+        printf("Dec");
+        break;
+        default:
+        printf("Wrong Choice");
+        }*/
+        return 0;
+}
+// Print Number 1 to N
+#include <stdio. h>
+int main() {
+    int a, N;
+    printf("enter a number:");
+    scanf("%d", &N);
+
+    a = 1;
+    while(a <= N) {
+        printf("%d ", a);
+        a++;
+    }
+    return 0;
+}
+#include <stdio.h>
+
+int main()
+{
+    //print even numbers from 1toN
+   /* int a,N;
+    printf("enter a number");
+    scanf("%d",&N);
+    a=2;
+    while(a<=N){
+        if(a%2==0){
+            printf("%d",a);
+            }
+            a++;
+    }*/
+    
+    //Find The Sum of First N natural numbers
+  /*int a,N,sum;
+  printf("enter a number");
+  scanf("%d",&N);
+  a=1;
+  sum=0;
+  while(a<=N){
+      sum=sum+a;
+      a++;
+  }
+  printf("Sum=%d",sum); */
+  
+  //Find The Factorial Of A number
+ /* int a,N,f;
+  printf("enter a number");
+  scanf("%d",&N);
+  a=1;
+  f=1;
+  while(a<=N){
+      f=f*a;
+      a++;
+  }
+  printf("f=%d",f); 
+   return 0;
+}
+ //Star Number Pattern
+  int i,j,N;
+  printf("enter a number");
+  scanf("%d",&N);
+  for(i=1;i<=N;i++){
+      for(j=1;j<=i;j++){
+          printf("*");
+      }
+      printf("\n");
+  }
+ return 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
