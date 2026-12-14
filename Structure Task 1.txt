@@ -1,0 +1,17 @@
+#include<stdio.h>
+#include<string.h>
+// Student Details
+struct Student
+{
+   int rollno;
+   char name[20];
+   int mark;
+}s1;
+void main()
+{
+   s1.rollno=56;
+   s1.mark=100;
+   strcpy(s1.name,"varshini");
+   printf("Name:%s\n Roll no:%d\n Mark:%d\n",s1.name,s1.rollno,s1.mark);
+}
+
