@@ -1,0 +1,36 @@
+#include <stdio.h>
+#include <string.h>
+struct Student
+{
+   char name[20];
+    int rollno;
+    int marks;
+}s1,s2,s3,s4,s5;
+void main()
+{
+strcpy(s1.name,"Varshini");
+s1.rollno=56;
+s1.marks=50;
+if(s1.marks>=80)
+printf(" STUDENTS SCORED ABOVE 80\n Name:%s\nRoll no:%d\nMark:%d\n",s1.name,s1.rollno,s1.marks);
+strcpy(s2.name,"Prabalya");
+s2.rollno=43;
+s2.marks=50;
+if(s2.marks>=80)
+printf("STUDENTS SCORED ABOVE 80\n Name:%s\nRoll no:%d\nMark:%d\n",s2.name,s2.rollno,s2.marks);
+strcpy(s3.name,"Janani");
+s3.rollno=38;
+s3.marks=65;
+if(s3.marks>=80)
+printf("STUDENTS SCORED ABOVE 80\n Name:%s\nRoll no:%d\nMark:%d\n",s3.name,s3.rollno,s3.marks);
+strcpy(s4.name,"Varsh");
+s4.rollno=55;
+s4.marks=82;
+if(s4.marks>=80)
+printf("STUDENTS SCORED ABOVE 80\n Name:%s\nRoll no:%d\nMark:%d\n",s4.name,s4.rollno,s4.marks);
+strcpy(s5.name,"Tulasi");
+s5.rollno=50;
+s5.marks=85;
+if(s5.marks>=80)
+printf("Name:%s\nRoll no:%d\nMark:%d\n",s5.name,s5.rollno,s5.marks);
+}

@@ -1,0 +1,33 @@
+#include <stdio.h>
+#include <string.h>
+struct Employee
+{
+char name[20];
+int id;
+int salary;
+}s1,s2,s3;
+void main()
+{
+     printf("THE HIGHEST SALARY EMPLOYEE:\n");
+ strcpy(s1.name,"Employee 1");
+ s1.id=23002;
+ s1.salary=45000;
+ strcpy(s2.name,"Employee 2");
+ s2.id=23003;
+ s2.salary=50000;
+ strcpy(s3.name,"Employee 3");
+ s3.id=23004;
+ s3.salary=60000;
+ if(s1.salary>s2.salary&&s1.salary>s3.salary)
+ {
+printf("Name:%s\nId:%d\nSalary:%d\n" ,s1.name,s1.id,s1.salary);
+}
+ else if(s2.salary>s1.salary&&s2.salary>s3.salary)
+ {
+ printf("Name:%s\nId:%d\nSalary:%d\n",s2.name,s2.id,s2.salary);
+ } 
+  else if(s3.salary>s1.salary&&s3.salary>s2.salary)
+  {
+ printf("Name:%s\nId:%d\nSalary:%d\n",s3.name,s3.id,s3.salary);
+ }
+  }
